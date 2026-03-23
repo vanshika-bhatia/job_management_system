@@ -1,4 +1,4 @@
-# 💼 Job Portal App - Java Spring Boot with REST APIs, ReactJS, MongoDB
+Job Management System | Spring Boot + React + MongoDB
 
 ## 📌 Project Overview
 **Job Portal App** is a simple full-stack web application designed to help users browse job listings and create new job posts. It is built using **Java Spring Boot** for the backend, **ReactJS** for the frontend, and **MongoDB** for data persistence.
@@ -84,7 +84,7 @@ job-portal-backend/
 │   │       └── templates/
 │   └── test
 │       └── java
-│           └── com.mahmudalam.jobportal.spring_boot_job_portal_app
+│           └── com.vanshikabhatia.jobportal
 ├── .env
 └── pom.xml
 
@@ -118,8 +118,8 @@ Ensure you have the following installed:
 ### 🔽 Backend Setup
 
 ```bash
-git clone https://github.com/Mahmud-Alam/spring-boot-job-portal-app.git
-cd spring-boot-job-portal-app
+git clone https://github.com/vanshika-bhatia/job_management_system.git
+cd job_management_system
 cd backend
 ```
 
@@ -225,11 +225,10 @@ Contributions are welcome! Please open an issue first to discuss what you would 
 ---
 
 ## 🏆 Author
-**Mahmud Alam**  
-- 🌍 Portfolio: [Mahmud Alam](https://mahmudalam.com/)  
-- 📧 Email: mahmudalam.official@gmail.com  
-- 🔗 **GitHub:** [GitHub](https://github.com/Mahmud-Alam)  
-- 🔗 **LinkedIn:** [LinkedIn](https://www.linkedin.com/in/mahmudalamofficial/)  
+**Vanshika Bhatia**  
+- 📧 Email: vanshikabhatia2904@gmail.com  
+- 🔗 **GitHub:** [GitHub](https://github.com/vanshika-bhatia)  
+- 🔗 **LinkedIn:** [LinkedIn](https://www.linkedin.com/in/vanshika-bhatia-905225295/) 
 
 ---
 
